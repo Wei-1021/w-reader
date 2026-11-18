@@ -1,0 +1,3 @@
+interface:
+  display_name: "W-Reader书源规则"
+  short_description: "分析小说网站并生成SiteBean规则"
